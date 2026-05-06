@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Publications du Laboratoire IUT Fotso Victor - Articles, thèses, conférences">
+  <title>Publications - Laboratoire de Recherche IUT Fotso Victor</title>
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <div class="logo"><img src="https://images.unsplash.com/photo-1562774053-701939374585?w=100" alt="Logo"><div class="logo-text"><h1>IUT Fotso Victor</h1><p>Laboratoire de Recherche - Bandjoun</p></div></div>
+      <nav><ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="about.html" class="nav-link">À propos</a></li>
+        <li><a href="equipe.html" class="nav-link">Équipe</a></li>
+        <li><a href="axes.html" class="nav-link">Axes de recherche</a></li>
+        <li><a href="publications.html" class="nav-link active">Publications</a></li>
+        <li><a href="projets.html" class="nav-link">Projets</a></li>
+        <li><a href="evenements.html" class="nav-link">Événements</a></li>
+        <li><a href="actualites.html" class="nav-link">Actualités</a></li>
+        <li><a href="partenaires.html" class="nav-link">Partenaires</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul></nav>
+      <div style="display: flex; align-items: center;">
+        <div class="lang-switcher"><button class="lang-btn active" data-lang="fr">FR</button><button class="lang-btn" data-lang="en">EN</button></div>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container"><h1>Publications</h1><p>Découvrez nos productions scientifiques récentes</p></div>
+  </section>
+
+  <section>
+    <div class="container search-container">
+      <div class="search-bar"><input type="text" class="search-input" placeholder="Rechercher une publication..."><i class="fas fa-search search-icon"></i></div>
+      
+      <div class="filters">
+        <button class="filter-btn type-filter active" data-type="all">Tous</button>
+        <button class="filter-btn type-filter" data-type="article">Articles</button>
+        <button class="filter-btn type-filter" data-type="these">Thèses</button>
+        <button class="filter-btn type-filter" data-type="conference">Conférences</button>
+        <button class="filter-btn type-filter" data-type="rapport">Rapports</button>
+      </div>
+      
+      <div style="margin-bottom: 20px; text-align: center;">
+        <label for="year-filter">Filtrer par année : </label>
+        <select id="year-filter" class="form-control" style="width: auto; display: inline-block;">
+          <option value="all">Toutes les années</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+          <option value="2023">2023</option>
+          <option value="2022">2022</option>
+        </select>
+      </div>
+
+      <div class="table-responsive">
+        <table class="table">
+          <thead><tr><th>Titre</th><th>Auteur(s)</th><th>Année</th><th>Type</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr class="publication-item" data-type="article" data-year="2024">
+              <td><strong>Deep Learning for Medical Image Analysis in Tropical Context</strong><br><small>Journal of Medical Systems</small></td>
+              <td>J. Kamga, A. Mbarga</td>
+              <td>2024</td>
+              <td><span class="badge badge-info">Article</span></td>
+              <td><a href="https://arxiv.org/pdf/2301.00001" download class="btn btn-outline btn-sm"><i class="fas fa-download"></i> PDF</a></td>
+            </tr>
+            <tr class="publication-item" data-type="article" data-year="2024">
+              <td><strong>Sustainable Building Materials from Laterite Soil</strong><br><small>Construction and Building Materials</small></td>
+              <td>M. Tchuente, P. Njiengui</td>
+              <td>2024</td>
+              <td><span class="badge badge-info">Article</span></td>
+              <td><a href="https://arxiv.org/pdf/2301.00002" download class="btn btn-outline btn-sm"><i class="fas fa-download"></i> PDF</a></td>
+            </tr>
+            <tr class="publication-item" data-type="these" data-year="2024">
+              <td><strong>Modélisation Mathématique de la Propagation du Paludisme</strong><br><small>Thèse de Doctorat</small></td>
+              <td>A. Mbarga</td>
+              <td>2024</td>
+              <td><span class="badge badge-success">Thèse</span></td>
+              <td><a href="https://arxiv.org/pdf/2301.00003" download class="btn btn-outline btn-sm"><i class="fas fa-download"></i> PDF</a></td>
+            </tr>
+            <tr class="publication-item" data-type="conference" data-year="2024">
+              <td><strong>IoT Sensors for Precision Agriculture in Cameroon</strong><br><small>IEEE Africon 2024</small></td>
+              <td>P. Njiengui, T. Kwedjo</td>
+              <td>2024</td>
+              <td><span class="badge badge-secondary">Conférence</span></td>
+              <td><a href="https://arxiv.org/pdf/2301.00004" download class="btn btn-outline btn-sm"><i class="fas fa-download"></i> PDF</a></td>
+            </tr>
+            <tr class="publication-item" data-type="article" data-year="2023">
+              <td><strong>Solar Panel Efficiency Optimization in Tropical Climate</strong><br><small>Renewable Energy Journal</small></td>
+              <td>S. Fonkou, P. Njiengui</td>
+              <td>2023</td>
+              <td><span class="badge badge-info">Article</span></td>
+              <td><a href="https://arxiv.org/pdf/2301.00005" download class="btn btn-outline btn-sm"><i class="fas fa-download"></i> PDF</a></td>
+            </tr>
+            <tr class="publication-item" data-type="rapport" data-year="2023">
+              <td><strong>Rapport Annuel 2023 - Activités de Recherche</strong><br><small>Laboratoire IUT Fotso Victor</small></td>
+              <td>Équipe du laboratoire</td>
+              <td>2023</td>
+              <td><span class="badge badge-secondary">Rapport</span></td>
+              <td><a href="https://arxiv.org/pdf/2301.00006" download class="btn btn-outline btn-sm"><i class="fas fa-download"></i> PDF</a></td>
+            </tr>
+            <tr class="publication-item" data-type="conference" data-year="2023">
+              <td><strong>Neural Networks for Crop Disease Detection</strong><br><small>ICMLA 2023</small></td>
+              <td>J. Kamga, T. Kwedjo</td>
+              <td>2023</td>
+              <td><span class="badge badge-secondary">Conférence</span></td>
+              <td><a href="https://arxiv.org/pdf/2301.00007" download class="btn btn-outline btn-sm"><i class="fas fa-download"></i> PDF</a></td>
+            </tr>
+            <tr class="publication-item" data-type="these" data-year="2023">
+              <td><strong>Cloud Architecture for Research Data Management</strong><br><small>Thèse de Doctorat</small></td>
+              <td>T. Kwedjo</td>
+              <td>2023</td>
+              <td><span class="badge badge-success">Thèse</span></td>
+              <td><a href="https://arxiv.org/pdf/2301.00008" download class="btn btn-outline btn-sm"><i class="fas fa-download"></i> PDF</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="no-results" style="display: none;">Aucune publication disponible pour ce filtre.</div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>Laboratoire de Recherche</h4><p style="color: rgba(255,255,255,0.8);">IUT Fotso Victor de Bandjoun</p></div>
+        <div><h4>Liens Rapides</h4><ul class="footer-links"><li><a href="about.html">À propos</a></li><li><a href="equipe.html">Équipe</a></li><li><a href="axes.html">Axes</a></li><li><a href="publications.html">Publications</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Contact</h4><ul class="footer-links"><li><i class="fas fa-envelope"></i> labo.recherche@iutfv.cm</li><li><i class="fas fa-phone"></i> +237 6XX XXX XXX</li></ul></div>
+        <div><h4>Horaires</h4><ul class="footer-links"><li>Lun-Ven: 8h00 - 17h00</li><li>Sam: 9h00 - 13h00</li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2025 Laboratoire de Recherche – IUT Fotso Victor de Bandjoun. Tous droits réservés.</p></div>
+    </div>
+  </footer>
+  <div class="back-to-top"><i class="fas fa-arrow-up"></i></div>
+  <script src="js/lang.js"></script><script src="js/main.js"></script><script src="js/filters.js"></script>
+</body>
+</html>
