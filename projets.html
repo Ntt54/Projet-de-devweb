@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets - Laboratoire de Recherche IUT Fotso Victor</title>
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <div class="logo"><img src="https://images.unsplash.com/photo-1562774053-701939374585?w=100" alt="Logo"><div class="logo-text"><h1>IUT Fotso Victor</h1><p>Laboratoire de Recherche - Bandjoun</p></div></div>
+      <nav><ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="about.html" class="nav-link">À propos</a></li>
+        <li><a href="equipe.html" class="nav-link">Équipe</a></li>
+        <li><a href="axes.html" class="nav-link">Axes</a></li>
+        <li><a href="publications.html" class="nav-link">Publications</a></li>
+        <li><a href="projets.html" class="nav-link active">Projets</a></li>
+        <li><a href="evenements.html" class="nav-link">Événements</a></li>
+        <li><a href="actualites.html" class="nav-link">Actualités</a></li>
+        <li><a href="partenaires.html" class="nav-link">Partenaires</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul></nav>
+      <div style="display: flex; align-items: center;">
+        <div class="lang-switcher"><button class="lang-btn active" data-lang="fr">FR</button><button class="lang-btn" data-lang="en">EN</button></div>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container"><h1>Projets de Recherche</h1><p>Découvrez nos projets en cours et terminés</p></div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="filters">
+        <button class="filter-btn project-filter active" data-status="all">Tous</button>
+        <button class="filter-btn project-filter" data-status="encours">En cours</button>
+        <button class="filter-btn project-filter" data-status="termine">Terminé</button>
+        <button class="filter-btn project-filter" data-status="avenir">À venir</button>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card project-item fade-in" data-status="encours">
+          <div class="card-body">
+            <span class="badge badge-success">En cours</span>
+            <h3 style="margin: 10px 0;">AI-Santé Cameroun</h3>
+            <p>Développement d'un système de diagnostic assisté par IA pour les maladies tropicales.</p>
+            <p><strong>Période:</strong> 2024 - 2026</p>
+            <p><strong>Financeur:</strong> ANR, IRD</p>
+            <p><strong>Chercheurs:</strong> J. Kamga, A. Mbarga</p>
+          </div>
+        </div>
+
+        <div class="card project-item fade-in" data-status="encours">
+          <div class="card-body">
+            <span class="badge badge-success">En cours</span>
+            <h3 style="margin: 10px 0;">Bâtiments Durables</h3>
+            <p>Utilisation de matériaux locaux pour la construction écologique en zone tropicale.</p>
+            <p><strong>Période:</strong> 2023 - 2025</p>
+            <p><strong>Financeur:</strong> MINESUP</p>
+            <p><strong>Chercheurs:</strong> M. Tchuente</p>
+          </div>
+        </div>
+
+        <div class="card project-item fade-in" data-status="encours">
+          <div class="card-body">
+            <span class="badge badge-success">En cours</span>
+            <h3 style="margin: 10px 0;">Agri-IoT</h3>
+            <p>Capteurs IoT pour l'agriculture de précision dans les exploitations camerounaises.</p>
+            <p><strong>Période:</strong> 2024 - 2026</p>
+            <p><strong>Financeur:</strong> Union Européenne</p>
+            <p><strong>Chercheurs:</strong> P. Njiengui, T. Kwedjo</p>
+          </div>
+        </div>
+
+        <div class="card project-item fade-in" data-status="termine">
+          <div class="card-body">
+            <span class="badge badge-secondary">Terminé</span>
+            <h3 style="margin: 10px 0;">Solaire Rural</h3>
+            <p>Systèmes photovoltaïques pour l'électrification des zones rurales.</p>
+            <p><strong>Période:</strong> 2021 - 2023</p>
+            <p><strong>Financeur:</strong> Banque Mondiale</p>
+            <p><strong>Chercheurs:</strong> S. Fonkou</p>
+          </div>
+        </div>
+
+        <div class="card project-item fade-in" data-status="termine">
+          <div class="card-body">
+            <span class="badge badge-secondary">Terminé</span>
+            <h3 style="margin: 10px 0;">Modèle Paludisme</h3>
+            <p>Modélisation mathématique de la propagation du paludisme au Cameroun.</p>
+            <p><strong>Période:</strong> 2020 - 2023</p>
+            <p><strong>Financeur:</strong> OMS</p>
+            <p><strong>Chercheurs:</strong> A. Ngassam</p>
+          </div>
+        </div>
+
+        <div class="card project-item fade-in" data-status="avenir">
+          <div class="card-body">
+            <span class="badge badge-info">À venir</span>
+            <h3 style="margin: 10px 0;">Eau Potable 2026</h3>
+            <p>Systèmes de purification d'eau low-cost pour villages isolés.</p>
+            <p><strong>Période:</strong> 2026 - 2028</p>
+            <p><strong>Financeur:</strong> En attente</p>
+            <p><strong>Chercheurs:</strong> Équipe à définir</p>
+          </div>
+        </div>
+      </div>
+      <div class="no-results" style="display: none;">Aucun projet trouvé pour ce statut.</div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>Laboratoire</h4><p style="color:rgba(255,255,255,0.8)">IUT Fotso Victor</p></div>
+        <div><h4>Liens</h4><ul class="footer-links"><li><a href="about.html">À propos</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Contact</h4><ul class="footer-links"><li>labo.recherche@iutfv.cm</li><li>+237 6XX XXX XXX</li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2025 Laboratoire de Recherche – IUT Fotso Victor. Tous droits réservés.</p></div>
+    </div>
+  </footer>
+  <div class="back-to-top"><i class="fas fa-arrow-up"></i></div>
+  <script src="js/lang.js"></script><script src="js/main.js"></script><script src="js/filters.js"></script>
+</body>
+</html>

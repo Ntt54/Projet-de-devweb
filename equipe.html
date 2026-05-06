@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Équipe du Laboratoire de Recherche IUT Fotso Victor - Chercheurs, doctorants, ingénieurs">
+  <title>Équipe - Laboratoire de Recherche IUT Fotso Victor</title>
+  
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  
+  <header class="header">
+    <div class="header-content">
+      <div class="logo">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=100" alt="Logo IUT Fotso Victor">
+        <div class="logo-text">
+          <h1>IUT Fotso Victor</h1>
+          <p>Laboratoire de Recherche - Bandjoun</p>
+        </div>
+      </div>
+      
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link" data-lang-key="navHome">Accueil</a></li>
+          <li><a href="about.html" class="nav-link" data-lang-key="navAbout">À propos</a></li>
+          <li><a href="equipe.html" class="nav-link active" data-lang-key="navTeam">Équipe</a></li>
+          <li><a href="axes.html" class="nav-link" data-lang-key="navAxes">Axes de recherche</a></li>
+          <li><a href="publications.html" class="nav-link" data-lang-key="navPublications">Publications</a></li>
+          <li><a href="projets.html" class="nav-link" data-lang-key="navProjects">Projets</a></li>
+          <li><a href="evenements.html" class="nav-link" data-lang-key="navEvents">Événements</a></li>
+          <li><a href="actualites.html" class="nav-link" data-lang-key="navNews">Actualités</a></li>
+          <li><a href="partenaires.html" class="nav-link" data-lang-key="navPartners">Partenaires</a></li>
+          <li><a href="contact.html" class="nav-link" data-lang-key="navContact">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div style="display: flex; align-items: center;">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+  
+  <section class="page-header">
+    <div class="container">
+      <h1 data-lang-key="navTeam">Équipe</h1>
+      <p>Découvrez les chercheurs, doctorants et ingénieurs qui font vivre notre laboratoire</p>
+    </div>
+  </section>
+  
+  <section>
+    <div class="container">
+      <div class="filters">
+        <button class="filter-btn team-filter active" data-category="all" data-lang-key="btnAll">Tous</button>
+        <button class="filter-btn team-filter" data-category="professeur" data-lang-key="categoryProfessors">Professeurs</button>
+        <button class="filter-btn team-filter" data-category="doctorant" data-lang-key="categoryPhD">Doctorants</button>
+        <button class="filter-btn team-filter" data-category="ingenieur" data-lang-key="categoryEngineers">Ingénieurs</button>
+        <button class="filter-btn team-filter" data-category="postdoc" data-lang-key="categoryPostdoc">Post-docs</button>
+      </div>
+      
+      <div class="grid grid-3">
+        <div class="card researcher-card fade-in team-member" data-researcher-id="1" data-category="professeur">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400" alt="Prof. Jean KAMGA" class="card-img-top">
+          <div class="card-body">
+            <span class="badge badge-info">Professeur</span>
+            <h3 style="margin: 10px 0;">Prof. Jean KAMGA</h3>
+            <p class="text-muted">Directeur du Laboratoire</p>
+            <p style="font-size: 0.9rem;"><i class="fas fa-flask"></i> Intelligence Artificielle, Machine Learning</p>
+            <p style="font-size: 0.9rem;"><i class="fas fa-envelope"></i> jean.kamga@iutfv.cm</p>
+          </div>
+        </div>
+        
+        <div class="card researcher-card fade-in team-member" data-researcher-id="2" data-category="professeur">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400" alt="Dr. Marie TCHUENTE" class="card-img-top">
+          <div class="card-body">
+            <span class="badge badge-info">Chercheuse Senior</span>
+            <h3 style="margin: 10px 0;">Dr. Marie TCHUENTE</h3>
+            <p class="text-muted">Génie Civil</p>
+            <p style="font-size: 0.9rem;"><i class="fas fa-flask"></i> Matériaux de construction durables</p>
+            <p style="font-size: 0.9rem;"><i class="fas fa-envelope"></i> marie.tchuente@iutfv.cm</p>
+          </div>
+        </div>
+        
+        <div class="card researcher-card fade-in team-member" data-researcher-id="3" data-category="professeur">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400" alt="Dr. Paul NJIENGUI" class="card-img-top">
+          <div class="card-body">
+            <span class="badge badge-info">Maître de Conférences</span>
+            <h3 style="margin: 10px 0;">Dr. Paul NJIENGUI</h3>
+            <p class="text-muted">Électronique</p>
+            <p style="font-size: 0.9rem;"><i class="fas fa-flask"></i> IoT, Systèmes embarqués</p>
+            <p style="font-size: 0.9rem;"><i class="fas fa-envelope"></i> paul.njiengui@iutfv.cm</p>
+          </div>
+        </div>
+        
+        <div class="card researcher-card fade-in team-member" data-researcher-id="4" data-category="doctorant">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400" alt="Alice MBARGA" class="card-img-top">
+          <div class="card-body">
+            <span class="badge badge-success">Doctorante</span>
+            <h3 style="margin: 10px 0;">Alice MBARGA</h3>
+            <p class="text-muted">Mathématiques Appliquées</p>
+            <p style="font-size: 0.9rem;"><i class="fas fa-flask"></i> Modélisation, Épidémiologie</p>
+            <p style="font-size: 0.9rem;"><i class="fas fa-envelope"></i> alice.mbarga@iutfv.cm</p>
+          </div>
+        </div>
+        
+        <div class="card researcher-card fade-in team-member" data-researcher-id="5" data-category="ingenieur">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Thomas KWEDJO" class="card-img-top">
+          <div class="card-body">
+            <span class="badge badge-secondary">Ingénieur</span>
+            <h3 style="margin: 10px 0;">Thomas KWEDJO</h3>
+            <p class="text-muted">Infrastructure IT</p>
+            <p style="font-size: 0.9rem;"><i class="fas fa-flask"></i> Cloud Computing, Big Data</p>
+            <p style="font-size: 0.9rem;"><i class="fas fa-envelope"></i> thomas.kwedjo@iutfv.cm</p>
+          </div>
+        </div>
+        
+        <div class="card researcher-card fade-in team-member" data-researcher-id="6" data-category="postdoc">
+          <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400" alt="Sarah FONKOU" class="card-img-top">
+          <div class="card-body">
+            <span class="badge badge-info">Post-doctorante</span>
+            <h3 style="margin: 10px 0;">Sarah FONKOU</h3>
+            <p class="text-muted">Énergie Renouvelable</p>
+            <p style="font-size: 0.9rem;"><i class="fas fa-flask"></i> Solaire Photovoltaïque</p>
+            <p style="font-size: 0.9rem;"><i class="fas fa-envelope"></i> sarah.fonkou@iutfv.cm</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="no-results" style="display: none;">Aucun membre trouvé dans cette catégorie.</div>
+    </div>
+  </section>
+  
+  <section style="background: var(--white-off);">
+    <div class="container">
+      <h2 class="section-title">Rejoignez notre équipe</h2>
+      <div style="text-align: center; max-width: 700px; margin: 0 auto;">
+        <p>Le laboratoire recrute régulièrement des doctorants, post-doctorants et ingénieurs de recherche. Consultez nos offres en cours ou contactez-nous pour une candidature spontanée.</p>
+        <a href="contact.html" class="btn btn-primary">Nous contacter</a>
+      </div>
+    </div>
+  </section>
+  
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Laboratoire de Recherche</h4>
+          <p style="color: rgba(255,255,255,0.8);">IUT Fotso Victor de Bandjoun</p>
+          <p style="color: rgba(255,255,255,0.8);">Université de Dschang</p>
+          <div class="social-links" style="margin-top: 20px;">
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="ResearchGate"><i class="fab fa-researchgate"></i></a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 data-lang-key="footerQuickLinks">Liens Rapides</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" data-lang-key="navAbout">À propos</a></li>
+            <li><a href="equipe.html" data-lang-key="navTeam">Équipe</a></li>
+            <li><a href="axes.html" data-lang-key="navAxes">Axes de recherche</a></li>
+            <li><a href="publications.html" data-lang-key="navPublications">Publications</a></li>
+            <li><a href="contact.html" data-lang-key="navContact">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 data-lang-key="footerContact">Contact</h4>
+          <ul class="footer-links">
+            <li><i class="fas fa-map-marker-alt"></i> Bandjoun, Cameroun</li>
+            <li><i class="fas fa-envelope"></i> labo.recherche@iutfv.cm</li>
+            <li><i class="fas fa-phone"></i> +237 6XX XXX XXX</li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4>Horaires</h4>
+          <ul class="footer-links">
+            <li>Lundi - Vendredi: 8h00 - 17h00</li>
+            <li>Samedi: 9h00 - 13h00</li>
+            <li>Dimanche: Fermé</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Laboratoire de Recherche – IUT Fotso Victor de Bandjoun. <span data-lang-key="footerRights">Tous droits réservés</span>.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <div class="back-to-top" aria-label="Retour en haut">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+  
+  <div class="modal">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Fermer">&times;</button>
+      <div class="modal-header"></div>
+      <div class="modal-body"></div>
+    </div>
+  </div>
+  
+  <script src="js/lang.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/filters.js"></script>
+</body>
+</html>

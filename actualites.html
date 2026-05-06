@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actualités - Laboratoire IUT Fotso Victor</title>
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <div class="logo"><img src="https://images.unsplash.com/photo-1562774053-701939374585?w=100" alt="Logo"><div class="logo-text"><h1>IUT Fotso Victor</h1><p>Laboratoire - Bandjoun</p></div></div>
+      <nav><ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="about.html" class="nav-link">À propos</a></li>
+        <li><a href="equipe.html" class="nav-link">Équipe</a></li>
+        <li><a href="axes.html" class="nav-link">Axes</a></li>
+        <li><a href="publications.html" class="nav-link">Publications</a></li>
+        <li><a href="projets.html" class="nav-link">Projets</a></li>
+        <li><a href="evenements.html" class="nav-link">Événements</a></li>
+        <li><a href="actualites.html" class="nav-link active">Actualités</a></li>
+        <li><a href="partenaires.html" class="nav-link">Partenaires</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul></nav>
+      <div style="display:flex;align-items:center;"><div class="lang-switcher"><button class="lang-btn active" data-lang="fr">FR</button><button class="lang-btn" data-lang="en">EN</button></div><div class="hamburger"><span></span><span></span><span></span></div></div>
+    </div>
+  </header>
+
+  <section class="page-header"><div class="container"><h1>Actualités</h1><p>Toutes les nouvelles du laboratoire</p></div></section>
+
+  <section>
+    <div class="container">
+      <div class="filters">
+        <button class="filter-btn news-filter active" data-category="all">Toutes</button>
+        <button class="filter-btn news-filter" data-category="prix">Prix & Distinctions</button>
+        <button class="filter-btn news-filter" data-category="soutenances">Soutenances</button>
+        <button class="filter-btn news-filter" data-category="publications">Publications</button>
+        <button class="filter-btn news-filter" data-category="annonces">Annonces</button>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card news-item fade-in" data-category="prix">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=400" alt="Prix" class="card-img-top">
+          <div class="card-body">
+            <span class="badge badge-info">Prix & Distinctions</span>
+            <h3 style="margin:10px 0;">Le Prof. Kamga reçoit le Prix de l'Innovation 2024</h3>
+            <p class="text-muted"><i class="far fa-calendar"></i> 15 Janvier 2025</p>
+            <p>Reconnaissance internationale pour ses travaux en Intelligence Artificielle appliquée à la santé.</p>
+            <a href="#" class="btn btn-outline">Lire la suite</a>
+          </div>
+        </article>
+
+        <article class="card news-item fade-in" data-category="soutenances">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400" alt="Soutenance" class="card-img-top">
+          <div class="card-body">
+            <span class="badge badge-success">Soutenances</span>
+            <h3 style="margin:10px 0;">Trois doctorants soutiennent avec succès</h3>
+            <p class="text-muted"><i class="far fa-calendar"></i> 10 Janvier 2025</p>
+            <p>Alice Mbarga, Thomas Kwedjo et Sarah Fonkou ont brillamment soutenu leurs thèses.</p>
+            <a href="#" class="btn btn-outline">Lire la suite</a>
+          </div>
+        </article>
+
+        <article class="card news-item fade-in" data-category="publications">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=400" alt="Publication" class="card-img-top">
+          <div class="card-body">
+            <span class="badge badge-secondary">Publications Majeures</span>
+            <h3 style="margin:10px 0;">Article publié dans Nature Communications</h3>
+            <p class="text-muted"><i class="far fa-calendar"></i> 5 Janvier 2025</p>
+            <p>Une étude révolutionnaire sur les matériaux de construction durables publiée.</p>
+            <a href="#" class="btn btn-outline">Lire la suite</a>
+          </div>
+        </article>
+
+        <article class="card news-item fade-in" data-category="annonces">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400" alt="Recrutement" class="card-img-top">
+          <div class="card-body">
+            <span class="badge badge-info">Annonces</span>
+            <h3 style="margin:10px 0;">Recrutement de 5 doctorants pour 2025</h3>
+            <p class="text-muted"><i class="far fa-calendar"></i> 20 Décembre 2024</p>
+            <p>Le laboratoire ouvre ses candidatures pour de nouvelles thèses en IA, Génie Civil et IoT.</p>
+            <a href="#" class="btn btn-outline">Lire la suite</a>
+          </div>
+        </article>
+
+        <article class="card news-item fade-in" data-category="prix">
+          <img src="https://images.unsplash.com/photo-1561489413-985b06da5bee?w=400" alt="Conférence" class="card-img-top">
+          <div class="card-body">
+            <span class="badge badge-info">Prix & Distinctions</span>
+            <h3 style="margin:10px 0;">Meilleur article à IEEE Africon 2024</h3>
+            <p class="text-muted"><i class="far fa-calendar"></i> 15 Décembre 2024</p>
+            <p>L'équipe IoT remporte le prix du meilleur article à la conférence IEEE Africon.</p>
+            <a href="#" class="btn btn-outline">Lire la suite</a>
+          </div>
+        </article>
+
+        <article class="card news-item fade-in" data-category="annonces">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=400" alt="Workshop" class="card-img-top">
+          <div class="card-body">
+            <span class="badge badge-info">Annonces</span>
+            <h3 style="margin:10px 0;">Workshop International Avril 2025</h3>
+            <p class="text-muted"><i class="far fa-calendar"></i> 1 Décembre 2024</p>
+            <p>Appel à contributions pour le workshop Innovation Technologique en Afrique Centrale.</p>
+            <a href="#" class="btn btn-outline">Lire la suite</a>
+          </div>
+        </article>
+      </div>
+      <div class="no-results" style="display:none;">Aucune actualité pour le moment.</div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>Laboratoire</h4><p style="color:rgba(255,255,255,0.8)">IUT Fotso Victor</p></div>
+        <div><h4>Liens</h4><ul class="footer-links"><li><a href="index.html">Accueil</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Contact</h4><ul class="footer-links"><li>labo.recherche@iutfv.cm</li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2025 Laboratoire de Recherche – IUT Fotso Victor. Tous droits réservés.</p></div>
+    </div>
+  </footer>
+  <div class="back-to-top"><i class="fas fa-arrow-up"></i></div>
+  <script src="js/lang.js"></script><script src="js/main.js"></script><script src="js/filters.js"></script>
+</body>
+</html>
